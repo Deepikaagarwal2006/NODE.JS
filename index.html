@@ -1,26 +1,27 @@
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
-<style>
-    h1{
-        color: blue;
-        text-align: center;
-    }
-</style>
-    <h1> HELLO WORLD!</h1>
-    <h3> MY  NAME IS DEEPIKA MITTAL</h3>
-    <H5>I'M STUDENT OF ELECTRTONICS ENGINEERING</H5>
-    <ul>
-        
-        <ol>apple</ol>
-        <ol>banana</ol>
-        <ol>orange</ol>
-        <ol>grape</ol>
+<body>
+    <h1>Hello, World!</h1>
 
+    <ul>
+        <li><a href="/home">Home</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/contact">Contact</a></li>
     </ul>
+    
 </body>
-</html>
+</html> -->
+
+// MONGODB 
+agar hume multiple task perform karne ho toh command hai bulkwrite()
+syntax = db.dataset_name.bulkwrite([
+    { insertOne: { document: { name: "John", age: 30 } } },
+    { updateOne: { filter: { name: "John" }, update: { $set: { age: 31 } } } },
+    { deleteOne: { filter: { name: "John" } } }
+])
+
