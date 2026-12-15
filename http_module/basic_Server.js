@@ -54,7 +54,7 @@ import http from "http";  // ESM  HTTP:-HyperText Transfer Protocol
 //const http = require("http");// commonjs
 
 // create basic http server 
-
+const homepage = fs.readFileSync("home.html");
 const server = http.createServer ((req , res)=>{
     console.log("Hello World");
 
