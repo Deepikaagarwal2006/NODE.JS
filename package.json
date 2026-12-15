@@ -1,0 +1,16 @@
+{
+  "name": "express",
+  "version": "1.0.0",
+  "description": "Abes engineering college",
+  "license": "ISC",
+  "author": "Deepika Mittal",
+  "type": "module",
+  "main": "node app.js",
+  
+  "scripts": {
+    "test": "cls"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
